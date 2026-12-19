@@ -9,7 +9,7 @@ export const portfolioData: PortfolioData = {
       'I am a Full Stack MERN Developer and Software Facilitator, currently working on UI/UX design.',
     email: 'vivekkhairnar99@gmail.com',
     github: 'https://github.com/VivekKhairnanr07',
-    resumeUrl: '/Vivek_Khairnar_Resume.pdf',
+    resumeUrl: `${import.meta.env.BASE_URL}Vivek_Khairnar_Resume.pdf`,
   },
   about: {
     introduction:
